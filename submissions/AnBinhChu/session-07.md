@@ -19,7 +19,7 @@ How Blockchain Works
 
 
 ## 4. Evidence
-![](ẢNH/EVIDENCE7.jpg)
+![Evidence:](ẢNH/EVIDENCE7.jpg)
 ## 5. Blockers
  
 
