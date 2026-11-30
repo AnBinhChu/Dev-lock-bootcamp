@@ -13,14 +13,19 @@ How Blockchain Works
 - Connect wallet vào dApp đơn giản.
 - Recap + Q&A + giới thiệu Phase 2.
 ## 2. Topic notes
+Khởi tạo ví testnet: Tạo ví trên mạng thử nghiệm bằng ví Eternl.
 
+Nhận token thử nghiệm: Nhận 10.000 tADA từ Cardano Testnets Faucet.
+
+Kiểm tra giao dịch: Tra cứu và xác minh giao dịch qua transaction hash.
+
+Kết nối dApp: Liên kết ví thành công vào sàn giao dịch phi tập trung Minswap (môi trường testnet).
 ## 3. Work completed
 
 
 
 ## 4. Evidence
-![Evidence:](../../ẢNH/EVIDENCE7.jpg)
-## 5. Blockers
+![Evidence:](../../images/EVIDENCE7.jpg)
  
 
 ## 6. Takeaway
